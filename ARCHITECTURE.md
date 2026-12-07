@@ -34,21 +34,3 @@ Flow: Markdown liegt unter `DOCS_ROOT`; Webapp (über den Express-Server) und MC
 
 Standard R1–R5 steht in `~/repos/speech-engine/ARCHITECTURE.md`.
 
-<!-- graph:auto:start -->
-## Graph-Auto (generated 2026-11-10 by `bin/arch_auto_block.py`, do not edit by hand)
-
-**Deep Modules** (cross-file edges):
-- `app/src/main.ts` — 4
-- `app/src/app/app.ts` — 4
-- `app/src/app/app.config.ts` — 2
-- `app/src/app/app.spec.ts` — 2
-- `start.sh` — 1
-- `bootstrap.sh` — 1
-
-**Interfaces** (modules/symbols imported or called from other files):
-- `app/src/main.ts` — used by 2 files
-- `app/src/app/app.ts` — used by 1 files
-
-**Bus connections** (redis / route / http nodes of the house graph):
-- none
-<!-- graph:auto:end -->
