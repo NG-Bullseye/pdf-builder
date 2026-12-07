@@ -28,7 +28,7 @@ Then open http://localhost:4200. The default `DOCS_ROOT` is `./docs/` (auto-crea
 CLI alternative:
 
 ```bash
-./build.sh example.md    # sample input shipped in the repo
+./build.sh themes/example/example.md    # sample input shipped in the repo
 ```
 
 PDF lands in `out/`.
@@ -86,7 +86,7 @@ bootstrap.sh         # idempotent setup (deps check, npm install, MCP build), st
 build.sh             # CLI entry
 start.sh             # boots server + webapp
 themes/default/      # ships in the public repo — plain
-themes/example/      # ships in the public repo — branded starting point
+themes/example/      # ships in the public repo — branded starting point + sample input example.md
 themes/<other>/      # gitignored — your private brand
 docs/                # gitignored — your content
 out/                 # gitignored — CLI build artefacts
