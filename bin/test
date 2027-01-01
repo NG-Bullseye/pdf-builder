@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Alle Tests: Vitest der Web-App (ng test). Fehlt node_modules, erst aus dem Lockfile installieren.
+cd "$(dirname "${BASH_SOURCE[0]}")/../app" || exit 2
+[ -d node_modules ] || timeout 300 npm ci --no-audit --no-fund || exit 2
+exec timeout 240 npx ng test --watch=false
